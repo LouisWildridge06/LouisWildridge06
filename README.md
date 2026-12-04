@@ -21,6 +21,8 @@ Projet	Description	Technologies
 Dashboard CRM · Nice Volley Ball	Tableau de bord interne pour un club de volley-ball professionnel : billetterie (Weezevent), campagnes marketing (Brevo), contacts et segmentation. Projet de groupe BTS SIO SLAM.	HTML, CSS, Vite, Tailwind CSS, JavaScript
 IrisSpace	Plateforme web de gestion administrative scolaire, interface multi-pages avec navigation latérale.	Vite, Tailwind CSS, JavaScript
 Projet PHP / SQL	À compléter : description en une phrase.	PHP, PostgreSQL
+
+
 Me contacter
 Email : louis.wildridge@mediaschool.me
 LinkedIn : linkedin.com/in/TON-PROFIL
