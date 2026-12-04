@@ -5,7 +5,7 @@
   <a href="https://TON-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-voir%20mon%20site-1F3A5C?style=flat" alt="Portfolio"></a>
   <a href="mailto:louis.wildridge@mediaschool.me"><img src="https://img.shields.io/badge/Email-me%20contacter-1F3A5C?style=flat" alt="Email"></a>
 </p>
----
+--- 
 À propos
 Étudiant en BTS SIO option SLAM à Nice.
 Je viens du support et du réseau (mairie, reconditionnement, maintenance VR) et je me spécialise dans le développement web.
