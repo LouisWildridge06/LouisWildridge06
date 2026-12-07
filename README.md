@@ -25,5 +25,3 @@ Projet PHP / SQL	À compléter : description en une phrase.	PHP, PostgreSQL
 
 Me contacter
 Email : louis.wildridge@mediaschool.me
-LinkedIn : linkedin.com/in/TON-PROFIL
-Portfolio :
